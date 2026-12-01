@@ -1,0 +1,1 @@
+</main><footer class="text-center py-4">ExplorePH <span class="mx-2">•</span> Tourism Destination Guide and Booking System <span class="mx-2">•</span> Academic Project Prototype</footer><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script></body></html>
